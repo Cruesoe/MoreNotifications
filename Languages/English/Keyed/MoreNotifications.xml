@@ -25,6 +25,9 @@
   <MoreNotifications_BatteryLowPercentTip>Warn when a draining grid holds less than this share of its total battery capacity.</MoreNotifications_BatteryLowPercentTip>
   <MoreNotifications_BatteryLowHours>Warn below time left: {0}h</MoreNotifications_BatteryLowHours>
   <MoreNotifications_BatteryLowHoursTip>Warn when a draining grid has less than this many in-game hours of charge left at its current rate. Either threshold triggers the alert.</MoreNotifications_BatteryLowHoursTip>
+  <MoreNotifications_BatteryLowChargeName>Warn below charge</MoreNotifications_BatteryLowChargeName>
+  <MoreNotifications_BatteryLowTimeName>Warn below time left</MoreNotifications_BatteryLowTimeName>
+  <MoreNotifications_HoursValue>{0}h</MoreNotifications_HoursValue>
   <MoreNotifications_NeedsBatteriesLow>Needs the Batteries low alert.</MoreNotifications_NeedsBatteriesLow>
 
   <MoreNotifications_HideLockedResearchBench>Hide research bench alert until unlocked</MoreNotifications_HideLockedResearchBench>
@@ -53,6 +56,7 @@
   <MoreNotifications_InjuryLostPartsTip>Also send the letter when a body part is destroyed, shot off or cut off. Parts removed by a planned operation are left out.</MoreNotifications_InjuryLostPartsTip>
   <MoreNotifications_InjuryDuringSurgery>Injuries during surgery</MoreNotifications_InjuryDuringSurgery>
   <MoreNotifications_InjuryDuringSurgeryTip>Also send a letter for a permanent injury or lost body part found while the pawn is under anesthesia, such as one from a failed operation. The game already sends its own letter when an operation fails.</MoreNotifications_InjuryDuringSurgeryTip>
+  <MoreNotifications_InjuryBodyParts>Body parts</MoreNotifications_InjuryBodyParts>
   <MoreNotifications_InjuryBrain>Brain</MoreNotifications_InjuryBrain>
   <MoreNotifications_InjuryBrainTip>Injuries to the brain.</MoreNotifications_InjuryBrainTip>
   <MoreNotifications_InjuryEyes>Eyes</MoreNotifications_InjuryEyes>
@@ -73,7 +77,7 @@
   <MoreNotifications_SurgerySucceededLabel>Surgery succeeded on {PATIENT_labelShort}</MoreNotifications_SurgerySucceededLabel>
   <MoreNotifications_SurgerySucceededText>{SURGEON_labelShort} has successfully operated on {PATIENT_labelShort} ({RECIPE_label}).</MoreNotifications_SurgerySucceededText>
   <MoreNotifications_WealthReadout>Colony wealth</MoreNotifications_WealthReadout>
-  <MoreNotifications_WealthReadoutTip>Shows the colony's wealth above the date. Hover it for items, buildings and pawns, the threat points and raid types that wealth brings, colonist expectations and visitor gifts.</MoreNotifications_WealthReadoutTip>
+  <MoreNotifications_WealthReadoutTip>Shows the colony's wealth above the date, or in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and raid types that wealth brings, colonist expectations and visitor gifts.</MoreNotifications_WealthReadoutTip>
   <MoreNotifications_ColonyWealth>Wealth {0}</MoreNotifications_ColonyWealth>
   <MoreNotifications_ColonyWealthTip>Colony wealth: {0}\nItems: {1}\nBuildings: {2}\nPawns: {3}</MoreNotifications_ColonyWealthTip>
   <MoreNotifications_WealthTipRaids>Raids</MoreNotifications_WealthTipRaids>

@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Loaded only with UI Rethemed - Notifications (LoadFolders.xml), so it may reference it and Core. -->
+  <PropertyGroup>
+    <TargetFrameworks>net10.0</TargetFrameworks>
+    <RootNamespace>MoreNotificationsUIRethemedNotifications</RootNamespace>
+    <AssemblyName>MoreNotificationsUIRethemedNotifications</AssemblyName>
+    <Nullable>disable</Nullable>
+    <UIRethemedCoreDll Condition="'$(UIRethemedCoreDll)' == ''">$(UIRETHEMED_CORE_DLL)</UIRethemedCoreDll>
+    <UIRethemedCoreDll Condition="'$(UIRethemedCoreDll)' == ''">C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3832843406\Versions\$(RimWorldGameVersion)\Assemblies\UIRethemedCore.dll</UIRethemedCoreDll>
+    <UIRethemedNotificationsDll Condition="'$(UIRethemedNotificationsDll)' == ''">$(UIRETHEMED_NOTIFICATIONS_DLL)</UIRethemedNotificationsDll>
+    <UIRethemedNotificationsDll Condition="'$(UIRethemedNotificationsDll)' == ''">C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\3827650605\Versions\$(RimWorldGameVersion)\Assemblies\UIRethemedNotifications.dll</UIRethemedNotificationsDll>
+    <ModAssemblies>$(ModRepoRoot)$(RimWorldGameVersion)\Mods\UIRethemedNotifications\Assemblies\</ModAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MoreNotifications.csproj" Private="false" />
+    <Reference Include="UIRethemedCore">
+      <HintPath>$(UIRethemedCoreDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UIRethemedNotifications">
+      <HintPath>$(UIRethemedNotificationsDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <PackageReference Include="Krafs.Publicizer" Version="2.3.2" PrivateAssets="all" />
+    <Publicize Include="UIRethemedNotifications" />
+  </ItemGroup>
+
+  <Target Name="UIRethemedVerifyReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(UIRethemedCoreDll)')"
+           Text="UIRethemedCore.dll not found at '$(UIRethemedCoreDll)'. Subscribe to UI Rethemed - Core (Workshop 3832843406), set UIRETHEMED_CORE_DLL, or pass -p:UIRethemedCoreDll=..." />
+    <Error Condition="!Exists('$(UIRethemedNotificationsDll)')"
+           Text="UIRethemedNotifications.dll not found at '$(UIRethemedNotificationsDll)'. Subscribe to UI Rethemed - Notifications (Workshop 3827650605), set UIRETHEMED_NOTIFICATIONS_DLL, or pass -p:UIRethemedNotificationsDll=..." />
+  </Target>
+</Project>

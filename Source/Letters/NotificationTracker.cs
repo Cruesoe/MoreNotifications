@@ -32,7 +32,7 @@ public class NotificationTracker : GameComponent
 
     public NotificationTracker(Game game)
     {
-        Patch_GlobalControlsUtility_DoDate.Forget();
+        WealthReadout.Forget();
     }
 
     public override void GameComponentTick()

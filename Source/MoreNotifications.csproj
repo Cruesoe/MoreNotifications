@@ -7,4 +7,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <!-- The UI Rethemed add-ons are their own projects. -->
+  <ItemGroup>
+    <Compile Remove="UIRethemed\**;UIRethemedNotifications\**" />
+    <None Remove="UIRethemed\**;UIRethemedNotifications\**" />
+  </ItemGroup>
+
 </Project>

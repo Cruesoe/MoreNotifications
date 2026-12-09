@@ -3,5 +3,7 @@
   <v1.7>
     <li>/</li>
     <li>1.7</li>
+    <li IfModActive="LazyFridayStudio.UIRethemed.Core">1.7/Mods/UIRethemedCore</li>
+    <li IfModActive="LazyFridayStudio.UIRethemed.Notifications">1.7/Mods/UIRethemedNotifications</li>
   </v1.7>
 </loadFolders>

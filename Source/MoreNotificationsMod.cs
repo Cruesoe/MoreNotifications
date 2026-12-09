@@ -1,3 +1,4 @@
+using System;
 using HarmonyLib;
 using UnityEngine;
 using Verse;
@@ -12,6 +13,10 @@ public class MoreNotificationsMod : Mod
     private const float SubGroupGap = 8f;
 
     public static MoreNotificationsSettings Settings = null!;
+    public static MoreNotificationsMod Instance = null!;
+
+    // Set by the UI Rethemed add-on, which draws the page with Core's settings cards.
+    public static Action<Rect>? CoreSettingsDrawer;
 
     // Slider labels, rebuilt only when their value or the language changes.
     private static int percentLabelValue = -1;
@@ -22,6 +27,7 @@ public class MoreNotificationsMod : Mod
 
     public MoreNotificationsMod(ModContentPack content) : base(content)
     {
+        Instance = this;
         Settings = GetSettings<MoreNotificationsSettings>();
         new Harmony(content.PackageId).PatchAll(typeof(MoreNotificationsMod).Assembly);
     }
@@ -30,6 +36,20 @@ public class MoreNotificationsMod : Mod
 
     public override void DoSettingsWindowContents(Rect inRect)
     {
+        if (CoreSettingsDrawer != null)
+        {
+            try
+            {
+                CoreSettingsDrawer(inRect);
+                return;
+            }
+            catch (Exception ex)
+            {
+                CoreSettingsDrawer = null;
+                Log.Error("[More Notifications] The UI Rethemed settings page failed and the vanilla page is used for this session: " + ex);
+            }
+        }
+
         Listing_Standard list = new Listing_Standard { ColumnWidth = (inRect.width - Listing.ColumnSpacing) / 2f };
         list.Begin(inRect);
 

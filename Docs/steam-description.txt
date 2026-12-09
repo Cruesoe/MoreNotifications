@@ -20,7 +20,7 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 
 [h2]Readouts[/h2]
 [list]
-[*][b]Colony wealth[/b]: your wealth above the date. Hover it for items, buildings and pawns, the threat points and the raid types that wealth unlocks, the next colonist expectation level, visitor gifts and tribute collectors.
+[*][b]Colony wealth[/b]: your wealth above the date, or as a row in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and the raid types that wealth unlocks, the next colonist expectation level, visitor gifts and tribute collectors.
 [/list]
 
 [h2]Settings[/h2]
@@ -34,6 +34,7 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 [list]
 [*]Works alongside [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3793535492]Vanilla UI+[/url], which hands these features over to More Notifications when both are active.
 [*]Works with other HUD mods that redraw the date, since the wealth line is added next to it.
+[*]With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3832843406]UI Rethemed - Core[/url], the settings page takes on its look; with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3827650605]UI Rethemed - Notifications[/url], colony wealth joins its Events list.
 [*]Not compatible with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3534224324]Letter Gravship Ready[/url] or [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2592535960]Letter Permanent Injury[/url], which send the same letters.
 [*]Safe to add to an existing save. Existing permanent injuries are recorded on load and don't send letters.
 [/list]

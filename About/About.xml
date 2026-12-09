@@ -17,6 +17,8 @@
   </modDependencies>
   <loadAfter>
     <li>brrainz.harmony</li>
+    <li>LazyFridayStudio.UIRethemed.Core</li>
+    <li>LazyFridayStudio.UIRethemed.Notifications</li>
   </loadAfter>
   <description>Adds the alerts, letters and readouts the base game leaves out, each with its own switch.
 
@@ -33,11 +35,11 @@ Letters:
 - Surgery succeeded: an operation that could have failed went well.
 
 Readouts:
-- Colony wealth above the date. Hover it for items, buildings and pawns, the threat points and raid types your wealth brings, colonist expectations and visitor gifts.
+- Colony wealth above the date, or in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and raid types your wealth brings, colonist expectations and visitor gifts.
 
 Every alert, letter and readout can be turned off in the mod settings.
 
-Works alongside Vanilla UI+, which hands these features over to More Notifications. Safe to add to an existing save.
+Works alongside Vanilla UI+, which hands these features over to More Notifications. With UI Rethemed - Core, the settings page takes on its look. Safe to add to an existing save.
 
 Not compatible with Letter Gravship Ready or Letter Permanent Injury, which send the same letters.</description>
   <incompatibleWith>
