@@ -36,5 +36,11 @@ Readouts:
 
 Every alert, letter and readout can be turned off in the mod settings.
 
-Works alongside Vanilla UI+, which hands these features over to More Notifications. Safe to add to an existing save.</description>
+Works alongside Vanilla UI+, which hands these features over to More Notifications. Safe to add to an existing save.
+
+Not compatible with Letter Gravship Ready or Letter Permanent Injury, which send the same letters.</description>
+  <incompatibleWith>
+    <li>7h0m4s.RimWorld.RimworldLetterGravShipReady</li>
+    <li>Buggy.RimWorld.LetterPermanentInjury</li>
+  </incompatibleWith>
 </ModMetaData>

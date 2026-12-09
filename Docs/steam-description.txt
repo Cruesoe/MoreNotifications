@@ -33,6 +33,7 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 [list]
 [*]Works alongside [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3793535492]Vanilla UI+[/url], which hands these features over to More Notifications when both are active.
 [*]Works with other HUD mods that redraw the date, since the wealth line is added next to it.
+[*]Not compatible with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3534224324]Letter Gravship Ready[/url] or [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2592535960]Letter Permanent Injury[/url], which send the same letters.
 [*]Safe to add to an existing save. Colonists' existing permanent injuries are recorded on load and don't send letters.
 [/list]
 
