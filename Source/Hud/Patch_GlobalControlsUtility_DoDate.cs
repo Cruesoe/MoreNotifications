@@ -14,7 +14,7 @@ public static class Patch_GlobalControlsUtility_DoDate
 
     public static void Postfix(float leftX, float width, ref float curBaseY)
     {
-        if (!MoreNotificationsMod.Settings.wealthReadout || Event.current.type == EventType.Layout || !WealthReadout.OnDateLine)
+        if (!MoreNotificationsMod.Settings.wealthReadout || !WealthReadout.OnDateLine)
         {
             return;
         }

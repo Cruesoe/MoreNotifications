@@ -12,7 +12,7 @@ public class Alert_BatteriesLow : Alert
     private const float MinDrainPerTick = 1e-7f;
 
     private readonly List<Thing> batteries = new List<Thing>();
-    private readonly List<string> lines = new List<string>();
+    private readonly List<(float Percent, int TicksLeft)> lowNets = new List<(float, int)>();
     private readonly StringBuilder explanation = new StringBuilder();
     private int scannedFrame = -1;
 
@@ -25,9 +25,9 @@ public class Alert_BatteriesLow : Alert
     public override TaggedString GetExplanation()
     {
         explanation.Length = 0;
-        foreach (string line in lines)
+        foreach ((float percent, int ticksLeft) in lowNets)
         {
-            explanation.Append("  - ").AppendLine(line);
+            explanation.Append("  - ").AppendLine("MoreNotifications_BatteriesLowLine".Translate(percent.ToString("0"), ticksLeft.ToStringTicksToPeriod()));
         }
 
         return "MoreNotifications_BatteriesLowDesc".Translate(explanation.ToString().TrimEndNewlines());
@@ -53,7 +53,7 @@ public class Alert_BatteriesLow : Alert
 
         scannedFrame = Time.frameCount;
         batteries.Clear();
-        lines.Clear();
+        lowNets.Clear();
         List<Map> maps = Find.Maps;
         for (int m = 0; m < maps.Count; m++)
         {
@@ -100,7 +100,7 @@ public class Alert_BatteriesLow : Alert
             return;
         }
 
-        lines.Add("MoreNotifications_BatteriesLowLine".Translate(percent.ToString("0"), ticksLeft.ToStringTicksToPeriod()));
+        lowNets.Add((percent, ticksLeft));
         for (int i = 0; i < comps.Count; i++)
         {
             Thing parent = comps[i].parent;
