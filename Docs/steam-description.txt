@@ -1,0 +1,40 @@
+[b]Adds the alerts, letters and readouts the base game leaves out, each with its own switch.[/b]
+
+RimWorld tells you when a trader arrives, then lets the letter scroll away while they wait. It shows a gravship's cooldown ending as a message that disappears in seconds, and never mentions that a colonist's wound has become permanent. More Notifications fills those gaps.
+
+[h2]Alerts[/h2]
+[list]
+[*][b]Hostiles present[/b]: a critical alert while hostiles that are an active threat are on a map with your colonists. Click it to jump to them.
+[*][b]Bleeding out[/b]: a critical alert when a colonist or prisoner will die from blood loss within about 18 hours. Hover it to see how long each one has.
+[*][b]Trader available[/b]: stays up while a trade caravan, or an orbital trade ship you can reach by comms console, is still waiting. Click it to jump to the trader or the console.
+[*][b]Batteries low[/b]: a power grid is draining its batteries and is below the charge or the time left you set. Grids that are charging are ignored.
+[*][b]Research bench[/b]: the vanilla "Need research bench" alert stays hidden until research has made a research bench buildable.
+[/list]
+
+[h2]Letters[/h2]
+[list]
+[*][b]Gravship ready[/b]: a letter when a grav engine's launch cooldown ends, even when it ended in flight. Needs Odyssey.
+[*][b]Permanent injury[/b]: a letter when a colonist gets a scar or old wound that won't heal on its own, listing each injury and the body part.
+[/list]
+
+[h2]Readouts[/h2]
+[list]
+[*][b]Colony wealth[/b]: your wealth above the date. Hover it for items, buildings and pawns, the threat points and the raid types that wealth unlocks, the next colonist expectation level, visitor gifts and tribute collectors.
+[/list]
+
+[h2]Settings[/h2]
+[list]
+[*][b]Every alert, letter and readout[/b] has its own switch. All are on by default.
+[*][b]Batteries low[/b]: the charge (default 20%) and the hours left (default 6) that trigger it.
+[*][b]Permanent injury[/b]: which body parts count: brain, eyes, ears, internal organs, arms and legs, fingers and toes, and everything else. Fingers, toes and everything else are off by default.
+[/list]
+
+[h2]Compatibility[/h2]
+[list]
+[*]Works alongside [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3793535492]Vanilla UI+[/url], which hands these features over to More Notifications when both are active.
+[*]Works with other HUD mods that redraw the date, since the wealth line is added next to it.
+[*]Safe to add to an existing save. Colonists' existing permanent injuries are recorded on load and don't send letters.
+[/list]
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].

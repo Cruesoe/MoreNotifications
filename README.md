@@ -1,0 +1,11 @@
+# More Notifications
+
+A RimWorld mod that adds the alerts, letters and readouts the base game leaves out, each with its own switch.
+
+- **Alerts:** hostiles present, a colonist or prisoner bleeding out, a trader still available, and batteries running low. The vanilla "Need research bench" alert can stay hidden until a research bench is unlocked.
+- **Letters:** a gravship ready to launch again, and a colonist getting a permanent injury on the body parts you choose.
+- **Readouts:** colony wealth above the date, with a tooltip on what that wealth brings: threat points, raid types, colonist expectations and visitor gifts.
+
+## Discord
+
+Questions, bug reports and suggestions are welcome on [Discord](https://discord.gg/3Sfwq5C7np).
