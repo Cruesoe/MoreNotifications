@@ -37,10 +37,18 @@
   <MoreNotifications_NeedsOdyssey>Needs the Odyssey DLC.</MoreNotifications_NeedsOdyssey>
 
   <MoreNotifications_PermanentInjury>Permanent injury</MoreNotifications_PermanentInjury>
-  <MoreNotifications_PermanentInjuryTip>Letter when a colonist gets a permanent injury, such as a scar or an old wound, on one of the body parts ticked below. Scarification is ignored.</MoreNotifications_PermanentInjuryTip>
+  <MoreNotifications_PermanentInjuryTip>Letter when a pawn gets a permanent injury, such as a scar or an old wound, on one of the body parts ticked below. Scarification is ignored.</MoreNotifications_PermanentInjuryTip>
   <MoreNotifications_PermanentInjuryLabel>Permanent injury: {0}</MoreNotifications_PermanentInjuryLabel>
   <MoreNotifications_PermanentInjuryText>{PAWN_nameDef} has a permanent injury that won't heal on its own:\n\n{1}</MoreNotifications_PermanentInjuryText>
   <MoreNotifications_NeedsPermanentInjury>Needs the Permanent injury letter.</MoreNotifications_NeedsPermanentInjury>
+  <MoreNotifications_InjuryColonists>Colonists</MoreNotifications_InjuryColonists>
+  <MoreNotifications_InjuryColonistsTip>Your colonists, slaves included.</MoreNotifications_InjuryColonistsTip>
+  <MoreNotifications_InjuryPrisoners>Prisoners</MoreNotifications_InjuryPrisoners>
+  <MoreNotifications_InjuryPrisonersTip>Prisoners of the colony.</MoreNotifications_InjuryPrisonersTip>
+  <MoreNotifications_InjuryAnimals>Colony animals</MoreNotifications_InjuryAnimals>
+  <MoreNotifications_InjuryAnimalsTip>Animals that belong to the colony.</MoreNotifications_InjuryAnimalsTip>
+  <MoreNotifications_InjuryDuringSurgery>Injuries during surgery</MoreNotifications_InjuryDuringSurgery>
+  <MoreNotifications_InjuryDuringSurgeryTip>Also send a letter for a permanent injury found while the pawn is under anesthesia, such as one from a failed operation. The game already sends its own letter when an operation fails.</MoreNotifications_InjuryDuringSurgeryTip>
   <MoreNotifications_InjuryBrain>Brain</MoreNotifications_InjuryBrain>
   <MoreNotifications_InjuryBrainTip>Injuries to the brain.</MoreNotifications_InjuryBrainTip>
   <MoreNotifications_InjuryEyes>Eyes</MoreNotifications_InjuryEyes>
@@ -56,6 +64,10 @@
   <MoreNotifications_InjuryOther>Everything else</MoreNotifications_InjuryOther>
   <MoreNotifications_InjuryOtherTip>Injuries to any other part, such as the torso, head, skull, ribs, jaw or nose.</MoreNotifications_InjuryOtherTip>
 
+  <MoreNotifications_SurgerySucceeded>Surgery succeeded</MoreNotifications_SurgerySucceeded>
+  <MoreNotifications_SurgerySucceededTip>Letter when an operation that could have failed succeeds. The game only sends a letter when one fails.</MoreNotifications_SurgerySucceededTip>
+  <MoreNotifications_SurgerySucceededLabel>Surgery succeeded on {PATIENT_labelShort}</MoreNotifications_SurgerySucceededLabel>
+  <MoreNotifications_SurgerySucceededText>{SURGEON_labelShort} has successfully operated on {PATIENT_labelShort} ({RECIPE_label}).</MoreNotifications_SurgerySucceededText>
   <MoreNotifications_WealthReadout>Colony wealth</MoreNotifications_WealthReadout>
   <MoreNotifications_WealthReadoutTip>Shows the colony's wealth above the date. Hover it for items, buildings and pawns, the threat points and raid types that wealth brings, colonist expectations and visitor gifts.</MoreNotifications_WealthReadoutTip>
   <MoreNotifications_ColonyWealth>Wealth {0}</MoreNotifications_ColonyWealth>

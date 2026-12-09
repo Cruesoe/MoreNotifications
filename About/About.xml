@@ -29,7 +29,8 @@ Alerts:
 
 Letters:
 - Gravship ready: a grav engine's launch cooldown has ended (Odyssey).
-- Permanent injury: a colonist has a scar or old wound that won't heal, on the body parts you choose.
+- Permanent injury: a colonist, prisoner or colony animal has a scar or old wound that won't heal, on the body parts you choose.
+- Surgery succeeded: an operation that could have failed went well.
 
 Readouts:
 - Colony wealth above the date. Hover it for items, buildings and pawns, the threat points and raid types your wealth brings, colonist expectations and visitor gifts.

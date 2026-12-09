@@ -9,6 +9,7 @@ public class MoreNotificationsMod : Mod
     private const float Indent = 24f;
     private const float SliderRowHeight = 30f;
     private const float SliderLabelFraction = 0.5f;
+    private const float SubGroupGap = 8f;
 
     public static MoreNotificationsSettings Settings = null!;
 
@@ -52,6 +53,11 @@ public class MoreNotificationsMod : Mod
         Checkbox(list, 0f, "MoreNotifications_GravshipReady", ref Settings.gravshipReady, ModsConfig.OdysseyActive ? null : Keyed.Get("MoreNotifications_NeedsOdyssey"));
         Checkbox(list, 0f, "MoreNotifications_PermanentInjury", ref Settings.permanentInjury, null);
         string? injuryOff = Settings.permanentInjury ? null : Keyed.Get("MoreNotifications_NeedsPermanentInjury");
+        Checkbox(list, Indent, "MoreNotifications_InjuryColonists", ref Settings.injuryColonists, injuryOff);
+        Checkbox(list, Indent, "MoreNotifications_InjuryPrisoners", ref Settings.injuryPrisoners, injuryOff);
+        Checkbox(list, Indent, "MoreNotifications_InjuryAnimals", ref Settings.injuryAnimals, injuryOff);
+        Checkbox(list, Indent, "MoreNotifications_InjuryDuringSurgery", ref Settings.injuryDuringSurgery, injuryOff);
+        list.Gap(SubGroupGap);
         Checkbox(list, Indent, "MoreNotifications_InjuryBrain", ref Settings.injuryBrain, injuryOff);
         Checkbox(list, Indent, "MoreNotifications_InjuryEyes", ref Settings.injuryEyes, injuryOff);
         Checkbox(list, Indent, "MoreNotifications_InjuryEars", ref Settings.injuryEars, injuryOff);
@@ -59,6 +65,7 @@ public class MoreNotificationsMod : Mod
         Checkbox(list, Indent, "MoreNotifications_InjuryLimbs", ref Settings.injuryLimbs, injuryOff);
         Checkbox(list, Indent, "MoreNotifications_InjuryDigits", ref Settings.injuryDigits, injuryOff);
         Checkbox(list, Indent, "MoreNotifications_InjuryOther", ref Settings.injuryOther, injuryOff);
+        Checkbox(list, 0f, "MoreNotifications_SurgerySucceeded", ref Settings.surgerySucceeded, null);
 
         list.End();
     }

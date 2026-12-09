@@ -13,14 +13,15 @@ public class NotificationTracker : GameComponent
     // Grav engines seen on cooldown, by thing ID.
     private HashSet<int> coolingEngines = new HashSet<int>();
 
-    // Colonists already scanned and their permanent injuries, by thing ID and hediff load ID.
+    // Pawns already scanned and their permanent injuries, by thing ID and hediff load ID.
     private HashSet<int> scannedPawns = new HashSet<int>();
     private HashSet<int> knownInjuries = new HashSet<int>();
 
     private readonly HashSet<int> seenEngines = new HashSet<int>();
     private readonly HashSet<int> nextPawns = new HashSet<int>();
     private readonly HashSet<int> nextInjuries = new HashSet<int>();
-    private readonly List<Pawn> colonists = new List<Pawn>();
+    private readonly List<Pawn> pawns = new List<Pawn>();
+    private readonly List<Pawn> playerPawns = new List<Pawn>();
     private readonly List<Hediff_Injury> newInjuries = new List<Hediff_Injury>();
     private readonly StringBuilder lines = new StringBuilder();
 
@@ -95,9 +96,20 @@ public class NotificationTracker : GameComponent
         MoreNotificationsSettings settings = MoreNotificationsMod.Settings;
         nextPawns.Clear();
         nextInjuries.Clear();
-        colonists.Clear();
-        colonists.AddRange(PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_FreeColonists_NoLodgers);
-        foreach (Pawn pawn in colonists)
+        pawns.Clear();
+        pawns.AddRange(PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_FreeColonists_NoLodgers);
+        pawns.AddRange(PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_PrisonersOfColony);
+        playerPawns.Clear();
+        playerPawns.AddRange(PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_OfPlayerFaction);
+        foreach (Pawn pawn in playerPawns)
+        {
+            if (pawn.RaceProps.Animal && !pawn.IsQuestLodger())
+            {
+                pawns.Add(pawn);
+            }
+        }
+
+        foreach (Pawn pawn in pawns)
         {
             if (pawn.health?.hediffSet == null || pawn.InCryptosleep)
             {
@@ -108,6 +120,8 @@ public class NotificationTracker : GameComponent
             bool firstScan = !scannedPawns.Contains(pawn.thingIDNumber);
             nextPawns.Add(pawn.thingIDNumber);
             newInjuries.Clear();
+            bool sends = settings.permanentInjury && settings.CountsPawn(pawn)
+                && (settings.injuryDuringSurgery || !pawn.health.hediffSet.HasHediff(HediffDefOf.Anesthetic));
             List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
             for (int i = 0; i < hediffs.Count; i++)
             {
@@ -118,7 +132,7 @@ public class NotificationTracker : GameComponent
 
                 nextInjuries.Add(injury.loadID);
                 if (!firstScan && !knownInjuries.Contains(injury.loadID) && injury.Part != null
-                    && settings.permanentInjury && settings.Counts(InjuryParts.Of(injury.Part, hediffs)))
+                    && sends && settings.Counts(InjuryParts.Of(injury.Part, hediffs)))
                 {
                     newInjuries.Add(injury);
                 }

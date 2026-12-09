@@ -18,6 +18,10 @@ public class MoreNotificationsSettings : ModSettings
 
     public bool gravshipReady = true;
     public bool permanentInjury = true;
+    public bool injuryColonists = true;
+    public bool injuryPrisoners = true;
+    public bool injuryAnimals = true;
+    public bool injuryDuringSurgery;
     public bool injuryBrain = true;
     public bool injuryEyes = true;
     public bool injuryEars = true;
@@ -25,6 +29,7 @@ public class MoreNotificationsSettings : ModSettings
     public bool injuryLimbs = true;
     public bool injuryDigits;
     public bool injuryOther;
+    public bool surgerySucceeded = true;
 
     public bool wealthReadout = true;
 
@@ -39,6 +44,10 @@ public class MoreNotificationsSettings : ModSettings
         Scribe_Values.Look(ref hideLockedResearchBench, "hideLockedResearchBench", true);
         Scribe_Values.Look(ref gravshipReady, "gravshipReady", true);
         Scribe_Values.Look(ref permanentInjury, "permanentInjury", true);
+        Scribe_Values.Look(ref injuryColonists, "injuryColonists", true);
+        Scribe_Values.Look(ref injuryPrisoners, "injuryPrisoners", true);
+        Scribe_Values.Look(ref injuryAnimals, "injuryAnimals", true);
+        Scribe_Values.Look(ref injuryDuringSurgery, "injuryDuringSurgery", false);
         Scribe_Values.Look(ref injuryBrain, "injuryBrain", true);
         Scribe_Values.Look(ref injuryEyes, "injuryEyes", true);
         Scribe_Values.Look(ref injuryEars, "injuryEars", true);
@@ -46,7 +55,18 @@ public class MoreNotificationsSettings : ModSettings
         Scribe_Values.Look(ref injuryLimbs, "injuryLimbs", true);
         Scribe_Values.Look(ref injuryDigits, "injuryDigits", false);
         Scribe_Values.Look(ref injuryOther, "injuryOther", false);
+        Scribe_Values.Look(ref surgerySucceeded, "surgerySucceeded", true);
         Scribe_Values.Look(ref wealthReadout, "wealthReadout", true);
+    }
+
+    public bool CountsPawn(Pawn pawn)
+    {
+        if (pawn.IsPrisonerOfColony)
+        {
+            return injuryPrisoners;
+        }
+
+        return pawn.RaceProps.Animal ? injuryAnimals : injuryColonists;
     }
 
     public bool Counts(InjuryPart part)

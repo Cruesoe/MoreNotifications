@@ -14,7 +14,8 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 [h2]Letters[/h2]
 [list]
 [*][b]Gravship ready[/b]: a letter when a grav engine's launch cooldown ends, even when it ended in flight. Needs Odyssey.
-[*][b]Permanent injury[/b]: a letter when a colonist gets a scar or old wound that won't heal on its own, listing each injury and the body part.
+[*][b]Permanent injury[/b]: a letter when a colonist, prisoner or colony animal gets a scar or old wound that won't heal on its own, listing each injury and the body part.
+[*][b]Surgery succeeded[/b]: a letter when an operation that could have failed goes well. The game only tells you when one fails.
 [/list]
 
 [h2]Readouts[/h2]
@@ -26,7 +27,7 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 [list]
 [*][b]Every alert, letter and readout[/b] has its own switch. All are on by default.
 [*][b]Batteries low[/b]: the charge (default 20%) and the hours left (default 6) that trigger it.
-[*][b]Permanent injury[/b]: which body parts count: brain, eyes, ears, internal organs, arms and legs, fingers and toes, and everything else. Fingers, toes and everything else are off by default.
+[*][b]Permanent injury[/b]: whether colonists, prisoners and colony animals count, whether injuries found during surgery count (off by default, since the game already reports a failed operation), and which body parts count: brain, eyes, ears, internal organs, arms and legs, fingers and toes, and everything else. Fingers, toes and everything else are off by default.
 [/list]
 
 [h2]Compatibility[/h2]
@@ -34,7 +35,7 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 [*]Works alongside [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3793535492]Vanilla UI+[/url], which hands these features over to More Notifications when both are active.
 [*]Works with other HUD mods that redraw the date, since the wealth line is added next to it.
 [*]Not compatible with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3534224324]Letter Gravship Ready[/url] or [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2592535960]Letter Permanent Injury[/url], which send the same letters.
-[*]Safe to add to an existing save. Colonists' existing permanent injuries are recorded on load and don't send letters.
+[*]Safe to add to an existing save. Existing permanent injuries are recorded on load and don't send letters.
 [/list]
 
 [h2]Discord[/h2]
