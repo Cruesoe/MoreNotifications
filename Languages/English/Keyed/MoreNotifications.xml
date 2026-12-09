@@ -37,9 +37,9 @@
   <MoreNotifications_NeedsOdyssey>Needs the Odyssey DLC.</MoreNotifications_NeedsOdyssey>
 
   <MoreNotifications_PermanentInjury>Permanent injury</MoreNotifications_PermanentInjury>
-  <MoreNotifications_PermanentInjuryTip>Letter when a pawn gets a permanent injury, such as a scar or an old wound, on one of the body parts ticked below. Scarification is ignored.</MoreNotifications_PermanentInjuryTip>
+  <MoreNotifications_PermanentInjuryTip>Letter when a pawn gets a permanent injury, such as a scar, an old wound or a lost body part, on one of the body parts ticked below. Scarification is ignored.</MoreNotifications_PermanentInjuryTip>
   <MoreNotifications_PermanentInjuryLabel>Permanent injury: {0}</MoreNotifications_PermanentInjuryLabel>
-  <MoreNotifications_PermanentInjuryText>{PAWN_nameDef} has a permanent injury that won't heal on its own:\n\n{1}</MoreNotifications_PermanentInjuryText>
+  <MoreNotifications_PermanentInjuryText>{PAWN_nameDef} has been permanently injured:\n\n{1}</MoreNotifications_PermanentInjuryText>
   <MoreNotifications_NeedsPermanentInjury>Needs the Permanent injury letter.</MoreNotifications_NeedsPermanentInjury>
   <MoreNotifications_InjuryColonists>Colonists</MoreNotifications_InjuryColonists>
   <MoreNotifications_InjuryColonistsTip>Your colonists, slaves included.</MoreNotifications_InjuryColonistsTip>
@@ -47,8 +47,10 @@
   <MoreNotifications_InjuryPrisonersTip>Prisoners of the colony.</MoreNotifications_InjuryPrisonersTip>
   <MoreNotifications_InjuryAnimals>Colony animals</MoreNotifications_InjuryAnimals>
   <MoreNotifications_InjuryAnimalsTip>Animals that belong to the colony.</MoreNotifications_InjuryAnimalsTip>
+  <MoreNotifications_InjuryLostParts>Lost body parts</MoreNotifications_InjuryLostParts>
+  <MoreNotifications_InjuryLostPartsTip>Also send the letter when a body part is destroyed, shot off or cut off. Parts removed by a planned operation are left out.</MoreNotifications_InjuryLostPartsTip>
   <MoreNotifications_InjuryDuringSurgery>Injuries during surgery</MoreNotifications_InjuryDuringSurgery>
-  <MoreNotifications_InjuryDuringSurgeryTip>Also send a letter for a permanent injury found while the pawn is under anesthesia, such as one from a failed operation. The game already sends its own letter when an operation fails.</MoreNotifications_InjuryDuringSurgeryTip>
+  <MoreNotifications_InjuryDuringSurgeryTip>Also send a letter for a permanent injury or lost body part found while the pawn is under anesthesia, such as one from a failed operation. The game already sends its own letter when an operation fails.</MoreNotifications_InjuryDuringSurgeryTip>
   <MoreNotifications_InjuryBrain>Brain</MoreNotifications_InjuryBrain>
   <MoreNotifications_InjuryBrainTip>Injuries to the brain.</MoreNotifications_InjuryBrainTip>
   <MoreNotifications_InjuryEyes>Eyes</MoreNotifications_InjuryEyes>

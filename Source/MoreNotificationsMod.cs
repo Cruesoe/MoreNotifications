@@ -56,6 +56,7 @@ public class MoreNotificationsMod : Mod
         Checkbox(list, Indent, "MoreNotifications_InjuryColonists", ref Settings.injuryColonists, injuryOff);
         Checkbox(list, Indent, "MoreNotifications_InjuryPrisoners", ref Settings.injuryPrisoners, injuryOff);
         Checkbox(list, Indent, "MoreNotifications_InjuryAnimals", ref Settings.injuryAnimals, injuryOff);
+        Checkbox(list, Indent, "MoreNotifications_InjuryLostParts", ref Settings.injuryLostParts, injuryOff);
         Checkbox(list, Indent, "MoreNotifications_InjuryDuringSurgery", ref Settings.injuryDuringSurgery, injuryOff);
         list.Gap(SubGroupGap);
         Checkbox(list, Indent, "MoreNotifications_InjuryBrain", ref Settings.injuryBrain, injuryOff);

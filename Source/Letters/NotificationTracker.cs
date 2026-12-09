@@ -16,13 +16,18 @@ public class NotificationTracker : GameComponent
     // Pawns already scanned and their permanent injuries, by thing ID and hediff load ID.
     private HashSet<int> scannedPawns = new HashSet<int>();
     private HashSet<int> knownInjuries = new HashSet<int>();
+    private HashSet<int> knownLostParts = new HashSet<int>();
+
+    // Set when a save from before lost parts were tracked loads, so its existing missing parts are only recorded.
+    private bool lostPartsBaseline;
 
     private readonly HashSet<int> seenEngines = new HashSet<int>();
     private readonly HashSet<int> nextPawns = new HashSet<int>();
     private readonly HashSet<int> nextInjuries = new HashSet<int>();
+    private readonly HashSet<int> nextLostParts = new HashSet<int>();
     private readonly List<Pawn> pawns = new List<Pawn>();
     private readonly List<Pawn> playerPawns = new List<Pawn>();
-    private readonly List<Hediff_Injury> newInjuries = new List<Hediff_Injury>();
+    private readonly List<Hediff> newInjuries = new List<Hediff>();
     private readonly StringBuilder lines = new StringBuilder();
 
     public NotificationTracker(Game game)
@@ -50,11 +55,17 @@ public class NotificationTracker : GameComponent
         Scribe_Collections.Look(ref coolingEngines, "coolingEngines", LookMode.Value);
         Scribe_Collections.Look(ref scannedPawns, "scannedPawns", LookMode.Value);
         Scribe_Collections.Look(ref knownInjuries, "knownInjuries", LookMode.Value);
+        Scribe_Collections.Look(ref knownLostParts, "knownLostParts", LookMode.Value);
         if (Scribe.mode == LoadSaveMode.PostLoadInit)
         {
             coolingEngines ??= new HashSet<int>();
             scannedPawns ??= new HashSet<int>();
             knownInjuries ??= new HashSet<int>();
+            if (knownLostParts == null)
+            {
+                knownLostParts = new HashSet<int>();
+                lostPartsBaseline = true;
+            }
         }
     }
 
@@ -96,6 +107,7 @@ public class NotificationTracker : GameComponent
         MoreNotificationsSettings settings = MoreNotificationsMod.Settings;
         nextPawns.Clear();
         nextInjuries.Clear();
+        nextLostParts.Clear();
         pawns.Clear();
         pawns.AddRange(PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_FreeColonists_NoLodgers);
         pawns.AddRange(PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_PrisonersOfColony);
@@ -138,6 +150,18 @@ public class NotificationTracker : GameComponent
                 }
             }
 
+            List<Hediff_MissingPart> lost = pawn.health.hediffSet.GetMissingPartsCommonAncestors();
+            for (int i = 0; i < lost.Count; i++)
+            {
+                Hediff_MissingPart missing = lost[i];
+                nextLostParts.Add(missing.loadID);
+                if (!firstScan && !lostPartsBaseline && !knownLostParts.Contains(missing.loadID) && sends && settings.injuryLostParts
+                    && missing.lastInjury?.injuryProps?.useRemovedLabel != true && settings.Counts(InjuryParts.Of(missing.Part, hediffs)))
+                {
+                    newInjuries.Add(missing);
+                }
+            }
+
             if (newInjuries.Count > 0)
             {
                 SendInjuryLetter(pawn);
@@ -148,12 +172,15 @@ public class NotificationTracker : GameComponent
         scannedPawns.UnionWith(nextPawns);
         knownInjuries.Clear();
         knownInjuries.UnionWith(nextInjuries);
+        knownLostParts.Clear();
+        knownLostParts.UnionWith(nextLostParts);
+        lostPartsBaseline = false;
     }
 
     private void SendInjuryLetter(Pawn pawn)
     {
         lines.Length = 0;
-        foreach (Hediff_Injury injury in newInjuries)
+        foreach (Hediff injury in newInjuries)
         {
             lines.Append("  - ").Append(injury.LabelCap).Append(" (").Append(injury.Part.LabelCap).AppendLine(")");
         }

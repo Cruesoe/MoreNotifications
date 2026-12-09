@@ -21,6 +21,7 @@ public class MoreNotificationsSettings : ModSettings
     public bool injuryColonists = true;
     public bool injuryPrisoners = true;
     public bool injuryAnimals = true;
+    public bool injuryLostParts = true;
     public bool injuryDuringSurgery;
     public bool injuryBrain = true;
     public bool injuryEyes = true;
@@ -47,6 +48,7 @@ public class MoreNotificationsSettings : ModSettings
         Scribe_Values.Look(ref injuryColonists, "injuryColonists", true);
         Scribe_Values.Look(ref injuryPrisoners, "injuryPrisoners", true);
         Scribe_Values.Look(ref injuryAnimals, "injuryAnimals", true);
+        Scribe_Values.Look(ref injuryLostParts, "injuryLostParts", true);
         Scribe_Values.Look(ref injuryDuringSurgery, "injuryDuringSurgery", false);
         Scribe_Values.Look(ref injuryBrain, "injuryBrain", true);
         Scribe_Values.Look(ref injuryEyes, "injuryEyes", true);

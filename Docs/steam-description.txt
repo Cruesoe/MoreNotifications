@@ -14,7 +14,7 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 [h2]Letters[/h2]
 [list]
 [*][b]Gravship ready[/b]: a letter when a grav engine's launch cooldown ends, even when it ended in flight. Needs Odyssey.
-[*][b]Permanent injury[/b]: a letter when a colonist, prisoner or colony animal gets a scar or old wound that won't heal on its own, listing each injury and the body part.
+[*][b]Permanent injury[/b]: a letter when a colonist, prisoner or colony animal gets a scar or old wound that won't heal on its own, or loses a body part, listing each injury and the body part. Parts removed by a planned operation are left out.
 [*][b]Surgery succeeded[/b]: a letter when an operation that could have failed goes well. The game only tells you when one fails.
 [/list]
 
@@ -27,7 +27,7 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 [list]
 [*][b]Every alert, letter and readout[/b] has its own switch. All are on by default.
 [*][b]Batteries low[/b]: the charge (default 20%) and the hours left (default 6) that trigger it.
-[*][b]Permanent injury[/b]: whether colonists, prisoners and colony animals count, whether injuries found during surgery count (off by default, since the game already reports a failed operation), and which body parts count: brain, eyes, ears, internal organs, arms and legs, fingers and toes, and everything else. Fingers, toes and everything else are off by default.
+[*][b]Permanent injury[/b]: whether colonists, prisoners and colony animals count, whether lost body parts count, whether injuries found during surgery count (off by default, since the game already reports a failed operation), and which body parts count: brain, eyes, ears, internal organs, arms and legs, fingers and toes, and everything else. Fingers, toes and everything else are off by default.
 [/list]
 
 [h2]Compatibility[/h2]
