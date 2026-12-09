@@ -8,11 +8,17 @@ namespace MoreNotificationsUIRethemedNotifications
     [HarmonyPatch(typeof(ConditionRows), nameof(ConditionRows.Draw))]
     public static class Patch_ConditionRows_Draw
     {
-        public static void Postfix(GameConditionManager manager, float y)
+        // Draw moves y down as it lays out its rows, so the postfix takes the top from the prefix.
+        public static void Prefix(float y, out float __state)
+        {
+            __state = y;
+        }
+
+        public static void Postfix(GameConditionManager manager, float __state)
         {
             try
             {
-                WealthRow.Draw(manager, y);
+                WealthRow.Draw(manager, __state);
             }
             catch (Exception ex)
             {
