@@ -1,6 +1,6 @@
 [b]Adds the alerts, letters and readouts the base game leaves out, each with its own switch.[/b]
 
-RimWorld tells you when a trader arrives, then lets the letter scroll away while they wait. It shows a gravship's cooldown ending as a message that disappears in seconds, and never mentions that a colonist's wound has become permanent. More Notifications fills those gaps.
+RimWorld tells you once when a trader arrives, then says nothing while they wait. It shows a gravship's cooldown ending as a message that disappears in seconds, and never mentions that a colonist's wound has become permanent. More Notifications fills those gaps.
 
 [h2]Alerts[/h2]
 [list]
