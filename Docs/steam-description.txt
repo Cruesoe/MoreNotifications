@@ -8,7 +8,7 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 [*][b]Bleeding out[/b]: a critical alert when a colonist or prisoner will die from blood loss within about 18 hours. Hover it to see how long each one has.
 [*][b]Trader available[/b]: stays up while a trade caravan, or an orbital trade ship you can reach by comms console, is still waiting. Click it to jump to the trader or the console.
 [*][b]Batteries low[/b]: a power grid is draining its batteries and is below the charge or the time left you set. Grids that are charging are ignored.
-[*][b]Research bench[/b]: the vanilla "Need research bench" alert stays hidden until research has made a research bench buildable.
+[*][b]Research bench and batteries[/b]: the vanilla "Need research bench" and "Need batteries" alerts stay hidden until research has made one buildable.
 [/list]
 
 [h2]Letters[/h2]

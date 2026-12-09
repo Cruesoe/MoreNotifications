@@ -25,7 +25,7 @@ Alerts:
 - Bleeding out: a colonist or prisoner will die from blood loss within about 18 hours. Hover it to see how long each one has.
 - Trader available: a trade caravan, or an orbital trade ship you can reach by comms console, is still waiting.
 - Batteries low: a power grid is draining its batteries and is below the charge or time left you set.
-- The vanilla "Need research bench" alert can stay hidden until research has made a research bench buildable.
+- The vanilla "Need research bench" and "Need batteries" alerts can stay hidden until research has made one buildable.
 
 Letters:
 - Gravship ready: a grav engine's launch cooldown has ended (Odyssey).

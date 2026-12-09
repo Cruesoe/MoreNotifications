@@ -29,6 +29,8 @@
 
   <MoreNotifications_HideLockedResearchBench>Hide research bench alert until unlocked</MoreNotifications_HideLockedResearchBench>
   <MoreNotifications_HideLockedResearchBenchTip>Vanilla warns that you need a research bench even when research hasn't made one buildable yet. This hides that alert until at least one research bench is unlocked. Without mods that lock the bench behind research, this changes nothing.</MoreNotifications_HideLockedResearchBenchTip>
+  <MoreNotifications_HideLockedBatteries>Hide battery alert until unlocked</MoreNotifications_HideLockedBatteries>
+  <MoreNotifications_HideLockedBatteriesTip>Keeps the vanilla "Need batteries" alert hidden until research has made a battery buildable.</MoreNotifications_HideLockedBatteriesTip>
 
   <MoreNotifications_GravshipReady>Gravship ready</MoreNotifications_GravshipReady>
   <MoreNotifications_GravshipReadyTip>Letter when a grav engine's launch cooldown ends, including one that ended in flight. Vanilla only shows a short message.</MoreNotifications_GravshipReadyTip>

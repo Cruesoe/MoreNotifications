@@ -15,6 +15,7 @@ public class MoreNotificationsSettings : ModSettings
     public float batteryLowPercent = DefaultBatteryLowPercent;
     public float batteryLowHours = DefaultBatteryLowHours;
     public bool hideLockedResearchBench = true;
+    public bool hideLockedBatteries = true;
 
     public bool gravshipReady = true;
     public bool permanentInjury = true;
@@ -43,6 +44,7 @@ public class MoreNotificationsSettings : ModSettings
         Scribe_Values.Look(ref batteryLowPercent, "batteryLowPercent", DefaultBatteryLowPercent);
         Scribe_Values.Look(ref batteryLowHours, "batteryLowHours", DefaultBatteryLowHours);
         Scribe_Values.Look(ref hideLockedResearchBench, "hideLockedResearchBench", true);
+        Scribe_Values.Look(ref hideLockedBatteries, "hideLockedBatteries", true);
         Scribe_Values.Look(ref gravshipReady, "gravshipReady", true);
         Scribe_Values.Look(ref permanentInjury, "permanentInjury", true);
         Scribe_Values.Look(ref injuryColonists, "injuryColonists", true);

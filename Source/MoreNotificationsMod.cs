@@ -43,6 +43,7 @@ public class MoreNotificationsMod : Mod
         Settings.batteryLowPercent = Slider(list, percentLabel, Settings.batteryLowPercent, 1f, 99f, "MoreNotifications_BatteryLowPercentTip", batteriesOff);
         Settings.batteryLowHours = Slider(list, hoursLabel, Settings.batteryLowHours, 1f, 24f, "MoreNotifications_BatteryLowHoursTip", batteriesOff);
         Checkbox(list, 0f, "MoreNotifications_HideLockedResearchBench", ref Settings.hideLockedResearchBench, null);
+        Checkbox(list, 0f, "MoreNotifications_HideLockedBatteries", ref Settings.hideLockedBatteries, null);
 
         list.Gap();
         Header(list, "MoreNotifications_SectionHud");

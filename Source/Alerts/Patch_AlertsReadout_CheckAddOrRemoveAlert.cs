@@ -1,53 +1,20 @@
-using System.Collections.Generic;
 using HarmonyLib;
 using RimWorld;
 using Verse;
 
 namespace MoreNotifications.Alerts;
 
-// Hides "Need research bench" until research has made a research bench buildable.
+// Hides "Need research bench" and "Need batteries" until research has made one buildable.
 [HarmonyPatch(typeof(AlertsReadout), "CheckAddOrRemoveAlert")]
 public static class Patch_AlertsReadout_CheckAddOrRemoveAlert
 {
-    private static List<ThingDef>? researchBenches;
-
     public static void Prefix(Alert alert, ref bool forceRemove)
     {
-        if (alert is Alert_NeedResearchBench && MoreNotificationsMod.Settings.hideLockedResearchBench && !AnyResearchBenchUnlocked())
+        MoreNotificationsSettings settings = MoreNotificationsMod.Settings;
+        if ((alert is Alert_NeedResearchBench && settings.hideLockedResearchBench && !LockedBuildings.AnyUnlocked(typeof(Building_ResearchBench)))
+            || (alert is Alert_NeedBatteries && settings.hideLockedBatteries && !LockedBuildings.AnyUnlocked(typeof(Building_Battery))))
         {
             forceRemove = true;
         }
-    }
-
-    private static bool AnyResearchBenchUnlocked()
-    {
-        // Defs don't change after load, so the list lives for the session.
-        if (researchBenches == null)
-        {
-            researchBenches = new List<ThingDef>();
-            foreach (ThingDef def in DefDatabase<ThingDef>.AllDefsListForReading)
-            {
-                if (def.designationCategory != null && def.thingClass != null && typeof(Building_ResearchBench).IsAssignableFrom(def.thingClass))
-                {
-                    researchBenches.Add(def);
-                }
-            }
-        }
-
-        // With no recognizable bench, vanilla decides.
-        if (researchBenches.Count == 0)
-        {
-            return true;
-        }
-
-        foreach (ThingDef bench in researchBenches)
-        {
-            if (bench.IsResearchFinished)
-            {
-                return true;
-            }
-        }
-
-        return false;
     }
 }
