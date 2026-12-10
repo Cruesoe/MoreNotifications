@@ -4,7 +4,7 @@ A RimWorld mod that adds the alerts, letters and readouts the base game leaves o
 
 - **Alerts:** hostiles present, a colonist or prisoner bleeding out, a trader still available, and batteries running low. The vanilla "Need research bench" and "Need batteries" alerts can stay hidden until one is unlocked.
 - **Letters:** a gravship ready to launch again, a colonist, prisoner or colony animal getting a permanent injury or losing a body part, on the body parts you choose, and a successful operation.
-- **Readouts:** colony wealth above the date (or in UI Rethemed - Notifications' Events list), with a tooltip on what that wealth brings: threat points, raid types, colonist expectations and visitor gifts.
+- **Readouts:** colony wealth above the date (above the game conditions when a HUD mod moves the date, or in UI Rethemed - Notifications' Events list), with a tooltip on what that wealth brings: threat points, raid types, colonist expectations and visitor gifts.
 
 ## Discord
 

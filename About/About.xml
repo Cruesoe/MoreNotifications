@@ -26,7 +26,7 @@ Alerts:
 - Hostiles present: hostiles that are an active threat are on a map with your colonists.
 - Bleeding out: a colonist or prisoner will die from blood loss within about 18 hours. Hover it to see how long each one has.
 - Trader available: a trade caravan, or an orbital trade ship you can reach by comms console, is still waiting.
-- Batteries low: a power grid is draining its batteries and is below the charge or time left you set.
+- Batteries low: a power grid is draining its batteries and is below the charge or time left you set, or has run them flat and cut power.
 - The vanilla "Need research bench" and "Need batteries" alerts can stay hidden until research has made one buildable.
 
 Letters:
@@ -35,7 +35,7 @@ Letters:
 - Surgery succeeded: an operation that could have failed went well.
 
 Readouts:
-- Colony wealth above the date, or in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and raid types your wealth brings, colonist expectations and visitor gifts.
+- Colony wealth above the date (above the game conditions when a HUD mod moves the date), or in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and raid types your wealth brings, colonist expectations and visitor gifts.
 
 Every alert, letter and readout can be turned off in the mod settings.
 

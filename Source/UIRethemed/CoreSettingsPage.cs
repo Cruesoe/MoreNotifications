@@ -36,7 +36,7 @@ namespace MoreNotificationsUIRethemed
         private static readonly Action<float> setPercent = v => Settings.batteryLowPercent = v;
         private static readonly Action<float> setHours = v => Settings.batteryLowHours = v;
 
-        // Slider values, made once each per language.
+        // Slider labels, made once each; the hour labels again when the language changes.
         private static readonly string[] percents = new string[100];
         private static readonly string[] hours = new string[25];
         private static LoadedLanguage valueLanguage;

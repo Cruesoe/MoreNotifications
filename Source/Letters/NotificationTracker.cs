@@ -10,7 +10,6 @@ public class NotificationTracker : GameComponent
 {
     private const int CheckInterval = 250;
 
-    // Grav engines seen on cooldown, by thing ID.
     private HashSet<int> coolingEngines = new HashSet<int>();
 
     // Pawns already scanned and their permanent injuries, by thing ID and hediff load ID.

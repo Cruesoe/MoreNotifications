@@ -34,8 +34,8 @@ namespace MoreNotificationsUIRethemedNotifications
 
         public static bool Shows(GameConditionManager manager)
         {
-            Map map = manager == null ? null : manager.ownerMap ?? Find.AnyPlayerHomeMap;
-            shownMap = !failed && MoreNotificationsMod.Settings.wealthReadout && map != null && map.IsPlayerHome && map.wealthWatcher != null ? map : null;
+            Map map = manager == null ? null : WealthReadout.ShownMap;
+            shownMap = !failed && MoreNotificationsMod.Settings.wealthReadout && map != null && map.wealthWatcher != null ? map : null;
             return shownMap != null;
         }
 

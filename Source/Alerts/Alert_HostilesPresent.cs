@@ -77,7 +77,7 @@ public class Alert_HostilesPresent : Alert_Critical
             foreach (IAttackTarget target in map.attackTargetsCache.TargetsHostileToColony)
             {
                 Thing thing = target.Thing;
-                if (thing != null && !thing.Destroyed && GenHostility.IsActiveThreatToPlayer(target, canBeFogged: true))
+                if (thing != null && !thing.Destroyed && GenHostility.IsActiveThreatToPlayer(target))
                 {
                     hostiles.Add(thing);
                 }

@@ -1,4 +1,6 @@
 using System;
+using RimWorld;
+using RimWorld.Planet;
 using UnityEngine;
 using Verse;
 
@@ -9,7 +11,13 @@ public static class WealthReadout
     // Set by an add-on that draws the readout in its own place; the date line then steps aside.
     public static Func<bool>? DrawnElsewhere;
 
+    public const float RowHeight = 26f;
+    private const float RightPad = 7f;
+    private const float LineWidth = 200f;
+
+    private static int dateFrame = -10;
     private static LoadedLanguage? labelLanguage;
+
     private static int labelMapId = -1;
     private static int labelRounded = int.MinValue;
     private static string label = string.Empty;
@@ -38,6 +46,43 @@ public static class WealthReadout
                 Log.Error("[More Notifications] Couldn't tell where the colony wealth is drawn, so it goes back above the date for this session: " + ex);
                 return true;
             }
+        }
+    }
+
+    // Above the conditions list when no date line was drawn, as when a HUD mod shows the date elsewhere.
+    public static bool AboveConditions => MoreNotificationsMod.Settings.wealthReadout && dateFrame < Time.frameCount - 1 && OnDateLine && ShownMap != null;
+
+    public static Map? ShownMap
+    {
+        get
+        {
+            Map? current = Find.CurrentMap;
+            return current != null && current.IsPlayerHome && current.wealthWatcher != null ? current : Find.AnyPlayerHomeMap;
+        }
+    }
+
+    public static bool IsTopConditions(GameConditionManager manager) =>
+        WorldRendererUtility.WorldSelected ? manager == Find.World?.gameConditionManager : manager.ownerMap != null && manager.ownerMap == Find.CurrentMap;
+
+    public static void NoteDateDrawn() => dateFrame = Time.frameCount;
+
+    public static void DrawLine(float right, float bottom)
+    {
+        Map? map = ShownMap;
+        if (map?.wealthWatcher == null)
+        {
+            return;
+        }
+
+        Rect rect = new Rect(right - LineWidth, bottom - RowHeight, LineWidth - RightPad, RowHeight);
+        Text.Font = GameFont.Small;
+        Text.Anchor = TextAnchor.MiddleRight;
+        Widgets.Label(rect, Label(map));
+        Text.Anchor = TextAnchor.UpperLeft;
+        if (Mouse.IsOver(rect))
+        {
+            Widgets.DrawHighlight(rect);
+            TooltipHandler.TipRegion(rect, new TipSignal(Tip(map), 0x3D1E7A11));
         }
     }
 
