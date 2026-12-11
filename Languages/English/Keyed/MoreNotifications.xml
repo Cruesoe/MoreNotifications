@@ -18,9 +18,10 @@
   <MoreNotifications_TraderPresentOrbital>{0}, in orbit (trade using the comms console)</MoreNotifications_TraderPresentOrbital>
 
   <MoreNotifications_BatteriesLow>Batteries low</MoreNotifications_BatteriesLow>
-  <MoreNotifications_BatteriesLowTip>Alert when a power grid is draining its batteries and is below the charge or time threshold. Grids that are charging are ignored. Click to jump to a battery.</MoreNotifications_BatteriesLowTip>
-  <MoreNotifications_BatteriesLowDesc>These power grids are draining their batteries:\n\n{0}</MoreNotifications_BatteriesLowDesc>
+  <MoreNotifications_BatteriesLowTip>Alert when a power grid is draining its batteries and is below the charge or time threshold, or has run them flat and cut power to its devices. Grids that are charging are ignored. Click to jump to a battery.</MoreNotifications_BatteriesLowTip>
+  <MoreNotifications_BatteriesLowDesc>These power grids are running low on stored power:\n\n{0}</MoreNotifications_BatteriesLowDesc>
   <MoreNotifications_BatteriesLowLine>{0}% charge, {1} left</MoreNotifications_BatteriesLowLine>
+  <MoreNotifications_BatteriesOutLine>{0}% charge, out of power</MoreNotifications_BatteriesOutLine>
   <MoreNotifications_BatteryLowPercent>Warn below charge: {0}%</MoreNotifications_BatteryLowPercent>
   <MoreNotifications_BatteryLowPercentTip>Warn when a draining grid holds less than this share of its total battery capacity.</MoreNotifications_BatteryLowPercentTip>
   <MoreNotifications_BatteryLowHours>Warn below time left: {0}h</MoreNotifications_BatteryLowHours>

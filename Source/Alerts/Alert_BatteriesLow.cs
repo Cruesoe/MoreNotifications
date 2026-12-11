@@ -27,7 +27,10 @@ public class Alert_BatteriesLow : Alert
         explanation.Length = 0;
         foreach ((float percent, int ticksLeft) in lowNets)
         {
-            explanation.Append("  - ").AppendLine("MoreNotifications_BatteriesLowLine".Translate(percent.ToString("0"), ticksLeft.ToStringTicksToPeriod()));
+            string line = ticksLeft < 0
+                ? "MoreNotifications_BatteriesOutLine".Translate(percent.ToString("0"))
+                : "MoreNotifications_BatteriesLowLine".Translate(percent.ToString("0"), ticksLeft.ToStringTicksToPeriod());
+            explanation.Append("  - ").AppendLine(line);
         }
 
         return "MoreNotifications_BatteriesLowDesc".Translate(explanation.ToString().TrimEndNewlines());
@@ -85,19 +88,33 @@ public class Alert_BatteriesLow : Alert
             capacity += comps[i].Props.storedEnergyMax;
         }
 
-        float gainPerTick = net.CurrentEnergyGainRate();
-        if (capacity <= 0f || gainPerTick >= -MinDrainPerTick)
+        if (capacity <= 0f)
         {
             return;
         }
 
         float stored = net.CurrentStoredEnergy();
         float percent = stored / capacity * 100f;
-        int ticksLeft = Mathf.RoundToInt(Mathf.Min(stored / -gainPerTick, GenDate.TicksPerYear));
         MoreNotificationsSettings settings = MoreNotificationsMod.Settings;
-        if (percent > settings.batteryLowPercent && ticksLeft / (float)GenDate.TicksPerHour > settings.batteryLowHours)
+        float gainPerTick = net.CurrentEnergyGainRate();
+        int ticksLeft;
+        if (gainPerTick >= -MinDrainPerTick)
         {
-            return;
+            // The game switches consumers off once batteries run dry, which stops the drain.
+            if (percent > settings.batteryLowPercent || !HasStarvedParts(net))
+            {
+                return;
+            }
+
+            ticksLeft = -1;
+        }
+        else
+        {
+            ticksLeft = Mathf.RoundToInt(Mathf.Min(stored / -gainPerTick, GenDate.TicksPerYear));
+            if (percent > settings.batteryLowPercent && ticksLeft / (float)GenDate.TicksPerHour > settings.batteryLowHours)
+            {
+                return;
+            }
         }
 
         lowNets.Add((percent, ticksLeft));
@@ -109,5 +126,20 @@ public class Alert_BatteriesLow : Alert
                 batteries.Add(parent);
             }
         }
+    }
+
+    private static bool HasStarvedParts(PowerNet net)
+    {
+        List<CompPowerTrader> parts = net.powerComps;
+        for (int i = 0; i < parts.Count; i++)
+        {
+            CompPowerTrader part = parts[i];
+            if (!part.PowerOn && part.Props.PowerConsumption > 0f && part.parent != null && FlickUtility.WantsToBeOn(part.parent) && !part.parent.IsBrokenDown())
+            {
+                return true;
+            }
+        }
+
+        return false;
     }
 }
