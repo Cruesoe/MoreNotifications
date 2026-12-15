@@ -35,7 +35,7 @@ Letters:
 - Surgery succeeded: an operation that could have failed went well.
 
 Readouts:
-- Colony wealth above the date (above the game conditions when a HUD mod moves the date), or in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and raid types your wealth brings, colonist expectations and visitor gifts.
+- Colony wealth above the date (above the game conditions when a HUD mod moves the date), or in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and raid types your wealth brings, colonist expectations and visitor gifts. With Vanilla UI+ active, its own wealth line is used instead.
 
 Every alert, letter and readout can be turned off in the mod settings.
 

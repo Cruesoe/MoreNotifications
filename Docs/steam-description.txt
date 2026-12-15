@@ -20,7 +20,7 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 
 [h2]Readouts[/h2]
 [list]
-[*][b]Colony wealth[/b]: your wealth above the date (above the game conditions when a HUD mod moves the date), or as a row in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and the raid types that wealth unlocks, the next colonist expectation level, visitor gifts and tribute collectors.
+[*][b]Colony wealth[/b]: your wealth above the date (above the game conditions when a HUD mod moves the date), or as a row in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and the raid types that wealth unlocks, the next colonist expectation level, visitor gifts and tribute collectors. With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3793535492]Vanilla UI+[/url] active, its own wealth line is used instead.
 [/list]
 
 [h2]Settings[/h2]

@@ -67,7 +67,7 @@ public class MoreNotificationsMod : Mod
 
         list.Gap();
         Header(list, "MoreNotifications_SectionHud");
-        Checkbox(list, 0f, "MoreNotifications_WealthReadout", ref Settings.wealthReadout, null);
+        Checkbox(list, 0f, "MoreNotifications_WealthReadout", ref Settings.wealthReadout, Hud.WealthReadout.TakenByVanillaUiPlus ? Keyed.Get("MoreNotifications_WealthByVanillaUiPlus") : null);
 
         list.NewColumn();
         Header(list, "MoreNotifications_SectionLetters");

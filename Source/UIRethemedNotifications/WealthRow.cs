@@ -35,7 +35,7 @@ namespace MoreNotificationsUIRethemedNotifications
         public static bool Shows(GameConditionManager manager)
         {
             Map map = manager == null ? null : WealthReadout.ShownMap;
-            shownMap = !failed && MoreNotificationsMod.Settings.wealthReadout && map != null && map.wealthWatcher != null ? map : null;
+            shownMap = !failed && WealthReadout.Enabled && map != null && map.wealthWatcher != null ? map : null;
             return shownMap != null;
         }
 
