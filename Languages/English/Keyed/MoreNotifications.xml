@@ -79,6 +79,7 @@
   <MoreNotifications_SurgerySucceededText>{SURGEON_labelShort} has successfully operated on {PATIENT_labelShort} ({RECIPE_label}).</MoreNotifications_SurgerySucceededText>
   <MoreNotifications_WealthReadout>Colony wealth</MoreNotifications_WealthReadout>
   <MoreNotifications_WealthReadoutTip>Shows the colony's wealth above the date, or in the Events list with UI Rethemed - Notifications. Hover it for items, buildings and pawns, the threat points and raid types that wealth brings, colonist expectations and visitor gifts.</MoreNotifications_WealthReadoutTip>
+  <MoreNotifications_WealthByVanillaUiPlus>Vanilla UI+ shows colony wealth in its HUD while it is active.</MoreNotifications_WealthByVanillaUiPlus>
   <MoreNotifications_ColonyWealth>Wealth {0}</MoreNotifications_ColonyWealth>
   <MoreNotifications_ColonyWealthTip>Colony wealth: {0}\nItems: {1}\nBuildings: {2}\nPawns: {3}</MoreNotifications_ColonyWealthTip>
   <MoreNotifications_WealthTipRaids>Raids</MoreNotifications_WealthTipRaids>

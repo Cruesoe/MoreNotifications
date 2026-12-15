@@ -9,7 +9,7 @@ public static class Patch_GlobalControlsUtility_DoDate
     public static void Postfix(float leftX, float width, ref float curBaseY)
     {
         WealthReadout.NoteDateDrawn();
-        if (!MoreNotificationsMod.Settings.wealthReadout || !WealthReadout.OnDateLine || WealthReadout.ShownMap == null)
+        if (!WealthReadout.Enabled || !WealthReadout.OnDateLine || WealthReadout.ShownMap == null)
         {
             return;
         }

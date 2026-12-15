@@ -11,6 +11,11 @@ public static class WealthReadout
     // Set by an add-on that draws the readout in its own place; the date line then steps aside.
     public static Func<bool>? DrawnElsewhere;
 
+    // Vanilla UI+ draws its own wealth line in its HUD, so this one stays off while it is active.
+    public static readonly bool TakenByVanillaUiPlus = ModsConfig.IsActive("cruesoe.vanillauiplus");
+
+    public static bool Enabled => MoreNotificationsMod.Settings.wealthReadout && !TakenByVanillaUiPlus;
+
     public const float RowHeight = 26f;
     private const float RightPad = 7f;
     private const float LineWidth = 200f;
@@ -50,7 +55,7 @@ public static class WealthReadout
     }
 
     // Above the conditions list when no date line was drawn, as when a HUD mod shows the date elsewhere.
-    public static bool AboveConditions => MoreNotificationsMod.Settings.wealthReadout && dateFrame < Time.frameCount - 1 && OnDateLine && ShownMap != null;
+    public static bool AboveConditions => Enabled && dateFrame < Time.frameCount - 1 && OnDateLine && ShownMap != null;
 
     public static Map? ShownMap
     {

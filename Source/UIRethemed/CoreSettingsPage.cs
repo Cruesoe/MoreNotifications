@@ -124,7 +124,7 @@ namespace MoreNotificationsUIRethemed
         private static void ReadoutsCard(Listing_Standard listing)
         {
             listing.ColumnWidth -= 2f;
-            Tick(listing, "MoreNotifications_WealthReadout", ref Settings.wealthReadout);
+            Tick(listing, "MoreNotifications_WealthReadout", ref Settings.wealthReadout, MoreNotifications.Hud.WealthReadout.TakenByVanillaUiPlus ? "MoreNotifications_WealthByVanillaUiPlus" : null);
         }
 
         private static void LettersCard(Listing_Standard listing)
