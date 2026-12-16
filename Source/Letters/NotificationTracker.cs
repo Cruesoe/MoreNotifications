@@ -187,7 +187,7 @@ public class NotificationTracker : GameComponent
         Find.LetterStack.ReceiveLetter(
             "MoreNotifications_PermanentInjuryLabel".Translate(pawn.LabelShortCap),
             "MoreNotifications_PermanentInjuryText".Translate(pawn.Named("PAWN"), lines.ToString().TrimEndNewlines()),
-            LetterDefOf.NegativeEvent,
+            MoreNotificationsLetterDefOf.MoreNotifications_PermanentInjury,
             pawn);
     }
 }
