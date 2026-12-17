@@ -3,7 +3,7 @@
   <name>More Notifications</name>
   <author>Cruesoe</author>
   <packageId>cruesoe.morenotifications</packageId>
-  <modVersion IgnoreIfNoMatchingField="True">261215</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">261217</modVersion>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
