@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Looks like NegativeEvent but is its own def, so mods that act on negative event letters (saves on bad events) skip it. -->
+  <LetterDef ParentName="NegativeEvent">
+    <defName>MoreNotifications_PermanentInjury</defName>
+  </LetterDef>
+</Defs>

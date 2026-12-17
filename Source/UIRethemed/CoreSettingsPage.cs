@@ -117,6 +117,7 @@ namespace MoreNotificationsUIRethemed
                 SettingsCards.Readout(listing, T("MoreNotifications_BatteryLowTimeName"), needs, needs, hoursText(settings.batteryLowHours));
             }
 
+            Tick(listing, "MoreNotifications_InvisibleCreatureAlert", ref settings.invisibleCreatureAlert, ModsConfig.AnomalyActive ? null : "MoreNotifications_NeedsAnomaly");
             Tick(listing, "MoreNotifications_HideLockedResearchBench", ref settings.hideLockedResearchBench);
             Tick(listing, "MoreNotifications_HideLockedBatteries", ref settings.hideLockedBatteries);
         }
@@ -132,6 +133,7 @@ namespace MoreNotificationsUIRethemed
             listing.ColumnWidth -= 2f;
             MoreNotificationsSettings settings = Settings;
             Tick(listing, "MoreNotifications_GravshipReady", ref settings.gravshipReady, ModsConfig.OdysseyActive ? null : "MoreNotifications_NeedsOdyssey");
+            Tick(listing, "MoreNotifications_InvisibleCreatureLetter", ref settings.invisibleCreatureLetter, ModsConfig.AnomalyActive ? null : "MoreNotifications_NeedsAnomaly");
             Tick(listing, "MoreNotifications_SurgerySucceeded", ref settings.surgerySucceeded);
         }
 

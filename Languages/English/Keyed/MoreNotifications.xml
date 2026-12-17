@@ -31,6 +31,12 @@
   <MoreNotifications_HoursValue>{0}h</MoreNotifications_HoursValue>
   <MoreNotifications_NeedsBatteriesLow>Needs the Batteries low alert.</MoreNotifications_NeedsBatteriesLow>
 
+  <MoreNotifications_InvisibleCreatureAlert>Invisible creature detected</MoreNotifications_InvisibleCreatureAlert>
+  <MoreNotifications_InvisibleCreatureAlertTip>Critical alert while one of your proximity detectors senses an invisible creature. Vanilla only shows a short message and lights the detector. Click to jump to the detector.</MoreNotifications_InvisibleCreatureAlertTip>
+  <MoreNotifications_InvisibleCreatureLabel>Invisible creature detected</MoreNotifications_InvisibleCreatureLabel>
+  <MoreNotifications_InvisibleCreatureDesc>A proximity detector has sensed an invisible creature within range. The detector stays lit while the creature is near.</MoreNotifications_InvisibleCreatureDesc>
+  <MoreNotifications_NeedsAnomaly>Needs the Anomaly DLC.</MoreNotifications_NeedsAnomaly>
+
   <MoreNotifications_HideLockedResearchBench>Hide research bench alert until unlocked</MoreNotifications_HideLockedResearchBench>
   <MoreNotifications_HideLockedResearchBenchTip>Vanilla warns that you need a research bench even when research hasn't made one buildable yet. This hides that alert until at least one research bench is unlocked. Without mods that lock the bench behind research, this changes nothing.</MoreNotifications_HideLockedResearchBenchTip>
   <MoreNotifications_HideLockedBatteries>Hide battery alert until unlocked</MoreNotifications_HideLockedBatteries>
@@ -41,6 +47,9 @@
   <MoreNotifications_GravshipReadyLabel>Gravship ready</MoreNotifications_GravshipReadyLabel>
   <MoreNotifications_GravshipReadyText>{0} has finished its cooldown. The gravship is ready to launch.</MoreNotifications_GravshipReadyText>
   <MoreNotifications_NeedsOdyssey>Needs the Odyssey DLC.</MoreNotifications_NeedsOdyssey>
+
+  <MoreNotifications_InvisibleCreatureLetter>Invisible creature detected</MoreNotifications_InvisibleCreatureLetter>
+  <MoreNotifications_InvisibleCreatureLetterTip>Threat letter when one of your proximity detectors senses an invisible creature, so the game can pause if it pauses on threats. At most one letter an hour per map, and none while another detector there is already lit.</MoreNotifications_InvisibleCreatureLetterTip>
 
   <MoreNotifications_PermanentInjury>Permanent injury</MoreNotifications_PermanentInjury>
   <MoreNotifications_PermanentInjuryTip>Letter when a pawn gets a permanent injury, such as a scar, an old wound or a lost body part, on one of the body parts ticked below. Scarification is ignored.</MoreNotifications_PermanentInjuryTip>
