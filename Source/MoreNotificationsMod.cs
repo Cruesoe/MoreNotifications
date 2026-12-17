@@ -62,6 +62,7 @@ public class MoreNotificationsMod : Mod
         RefreshSliderLabels();
         Settings.batteryLowPercent = Slider(list, percentLabel, Settings.batteryLowPercent, 1f, 99f, "MoreNotifications_BatteryLowPercentTip", batteriesOff);
         Settings.batteryLowHours = Slider(list, hoursLabel, Settings.batteryLowHours, 1f, 24f, "MoreNotifications_BatteryLowHoursTip", batteriesOff);
+        Checkbox(list, 0f, "MoreNotifications_InvisibleCreatureAlert", ref Settings.invisibleCreatureAlert, ModsConfig.AnomalyActive ? null : Keyed.Get("MoreNotifications_NeedsAnomaly"));
         Checkbox(list, 0f, "MoreNotifications_HideLockedResearchBench", ref Settings.hideLockedResearchBench, null);
         Checkbox(list, 0f, "MoreNotifications_HideLockedBatteries", ref Settings.hideLockedBatteries, null);
 
@@ -72,6 +73,7 @@ public class MoreNotificationsMod : Mod
         list.NewColumn();
         Header(list, "MoreNotifications_SectionLetters");
         Checkbox(list, 0f, "MoreNotifications_GravshipReady", ref Settings.gravshipReady, ModsConfig.OdysseyActive ? null : Keyed.Get("MoreNotifications_NeedsOdyssey"));
+        Checkbox(list, 0f, "MoreNotifications_InvisibleCreatureLetter", ref Settings.invisibleCreatureLetter, ModsConfig.AnomalyActive ? null : Keyed.Get("MoreNotifications_NeedsAnomaly"));
         Checkbox(list, 0f, "MoreNotifications_PermanentInjury", ref Settings.permanentInjury, null);
         string? injuryOff = Settings.permanentInjury ? null : Keyed.Get("MoreNotifications_NeedsPermanentInjury");
         Checkbox(list, Indent, "MoreNotifications_InjuryColonists", ref Settings.injuryColonists, injuryOff);

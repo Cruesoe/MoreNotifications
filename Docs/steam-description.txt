@@ -8,11 +8,13 @@ RimWorld tells you once when a trader arrives, then says nothing while they wait
 [*][b]Bleeding out[/b]: a critical alert when a colonist or prisoner will die from blood loss within about 18 hours. Hover it to see how long each one has.
 [*][b]Trader available[/b]: stays up while a trade caravan, or an orbital trade ship you can reach by comms console, is still waiting. Click it to jump to the trader or the console.
 [*][b]Batteries low[/b]: a power grid is draining its batteries and is below the charge or the time left you set, or has run them flat and cut power. Grids that are charging are ignored.
+[*][b]Invisible creature detected[/b]: a critical alert while one of your proximity detectors senses an invisible creature. Click it to jump to the detector. Needs Anomaly.
 [*][b]Research bench and batteries[/b]: the vanilla "Need research bench" and "Need batteries" alerts stay hidden until research has made one buildable.
 [/list]
 
 [h2]Letters[/h2]
 [list]
+[*][b]Invisible creature detected[/b]: a threat letter when a proximity detector is triggered, so the game pauses if you have it pause on threats. At most one an hour per map. Needs Anomaly.
 [*][b]Gravship ready[/b]: a letter when a grav engine's launch cooldown ends, even when it ended in flight. Needs Odyssey.
 [*][b]Permanent injury[/b]: a letter when a colonist, prisoner or colony animal gets a scar or old wound that won't heal on its own, or loses a body part, listing each injury and the body part. Parts removed by a planned operation are left out.
 [*][b]Surgery succeeded[/b]: a letter when an operation that could have failed goes well. The game only tells you when one fails.

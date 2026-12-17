@@ -32,6 +32,7 @@ public class NotificationTracker : GameComponent
     public NotificationTracker(Game game)
     {
         WealthReadout.Forget();
+        InvisibleCreatureLetter.Forget();
     }
 
     public override void GameComponentTick()
